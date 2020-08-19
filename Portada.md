@@ -1,5 +1,5 @@
 # PROYECTO DE UNA PAGINA DE VENTAS ONLINE
-### Hola! bienvenidos a mi pagina de  tienda online en esta pagina desarrollaré una pagina web para una tienda en linea para la ciudad de ### Andahuaylas,para ello utilizaré la base de datos que estoy trabajando en el otro curso también aparte de la base de datos utilizaré:
+### Hola! bienvenidos a mi pagina de  tienda online en esta pagina desarrollaré una pagina web para una tienda en linea para la ciudad de Andahuaylas,para ello utilizaré la base de datos que estoy trabajando en el otro curso también aparte de la base de datos utilizaré:
 
  ## 1. HTML5 :
  ### esto ayudará a hacer mis maquetaciones necesarias para la pagina web 
