@@ -1,1 +1,1 @@
-http://pichihuafredy-001-site1.gtempurl.com/
+# LINK: https://tiendaonlineandahuaylas.000webhostapp.com/
