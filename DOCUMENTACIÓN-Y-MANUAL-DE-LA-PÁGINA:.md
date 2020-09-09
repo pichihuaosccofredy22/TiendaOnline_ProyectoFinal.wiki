@@ -9,5 +9,21 @@
 ![formulario de registro](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura2.PNG)
 # Pagina1.php:
 ### es la pagina principal donde el usuario registrado y se haya logeado correctamente pueda navegar en ella; 
-## Barra de navegacion de la pagina: ### el usuario podrá navegar en ella como: escogiendo productos o las categorías disponibles. También el usuario podrá cerrar sesión.
-![pagina1](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura3.PNG)   
+## Barra de navegacion de la pagina:
+###   el usuario podrá navegar en ella como: escogiendo productos o las categorías disponibles. También el usuario podrá cerrar sesión.
+![pagina1](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura3.PNG)
+### tambien la pagina tiene botones para que al usuario pueda facilitar en su búsqueda de productos
+![pagina1](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura4.png) 
+# PRODUCTOS.PHP:
+### Es la pagina que muestra todos los productos y de todas las categorías 
+![productos](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura7.png)
+![Productos](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura12.png)
+# Ventana de detalles de los Productos:
+### es la ventana que muestra los detalles de los productos por sí el usuario quiere saber más de los productos:
+![ventana](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura13.png) 
+# CARRITO DE COMPRAS
+### El carrito de  compras fue adaptado a la pagina para que calcule el precio y qué productos comprará el usuario, cada vez que seleccione nuevos productos el carrito de compras irá sumando la cantidad total y el monto total de los productos. Script de carrito de compras: https://p.w6liyopts.com/demos/crood_shopping_cart/web/
+![carrito de compras](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura10.PNG)
+![carrito de compras ](https://github.com/pichihuaosccofredy22/ImagenesDeMiPagina/blob/master/imagenes/Captura14.png)
+# MetodoDePago.php
+### ..........................
